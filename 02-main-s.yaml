@@ -3,11 +3,10 @@ kind: Service
 metadata:
   name: my-service-lb
 spec:
+  type: LoadBalancer
   selector:
-    environment: dev
-    project: roboshop
-    component: frontend
-    tier: frontend-tier
+    version: blue
+    app: nginx
   ports:
     - protocol: TCP
       port: 80
