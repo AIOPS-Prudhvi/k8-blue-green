@@ -20,5 +20,6 @@ spec:
       containers:
         - name: nginx
           image: prudhvi0906/blue-green:0.1.0
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
